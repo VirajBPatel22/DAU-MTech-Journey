@@ -1,0 +1,101 @@
+Patient_ID,Patient_Name,Age,Gender,Department,Doctor,Admission_Date,Discharge_Date,Stay_Days,Treatment_Cost,Patient_Type
+P1001,Isha Das,53,Male,General Medicine,Dr. Khan,08-09-2025,16-09-2025,8.0,24353.53,General
+P1002,Vikram Roy,47,Female,Cardiology,Dr. Mehta,02-06-2026,22-06-2026,20.0,146388.24,General
+P1003,Kabir Mehta,18,Female,Oncology,Dr. Verma,13-06-2025,27-06-2025,14.0,190144.55,General
+P1004,Diya Roy,14,Female,Pediatrics,Dr. Sharma,19-12-2025,08-01-2026,20.0,74580.83,General
+P1005,Diya Das,64,Male,Cardiology,Dr. Iyer,15-08-2026,22-08-2026,7.0,72594.01,General
+P1006,Priya Patel,66,Female,Neurology,Dr. Kapoor,12-10-2025,27-10-2025,15.0,239777.16,Emergency
+P1007,Meera Joshi,27,Female,General Medicine,Dr. Khan,25-06-2025,13-07-2025,18.0,73367.49,General
+P1008,Karan Gupta,25,Male,Neurology,Dr. Rao,23-08-2025,25-08-2025,2.0,34392.15,Emergency
+P1009,Kabir Mehta,81,Female,General Medicine,Dr. Khan,10-02-2026,25-02-2026,15.0,45750.38,General
+P1010,Diya Desai,3,Male,Pediatrics,Dr. Sharma,06-06-2026,22-06-2026,,54109.1,General
+P1011,Kavya Shah,66,Male,Oncology,Dr. Joshi,25-04-2026,12-05-2026,17.0,220318.28,General
+P1012,Arjun Verma,38,Male,Cardiology,Dr. Mehta,10-04-2026,11-04-2026,1.0,11492.17,General
+P1013,Kavya Verma,43,Male,General Medicine,Dr. Khan,06-06-2025,18-06-2025,12.0,49612.73,General
+P1014,Sanjay Desai,64,Male,Cardiology,Dr. Iyer,11-11-2025,19-11-2025,8.0,59685.31,General
+P1015,Manish Iyer,34,Female,Oncology,Dr. Verma,02-05-2026,20-05-2026,18.0,289127.8,Emergency
+P1016,Manish Joshi,57,Male,General Medicine,Dr. Patel,13-02-2026,25-02-2026,12.0,55640.13,Emergency
+P1017,Rohan Roy,88,Male,Cardiology,Dr. Mehta,24-08-2025,12-09-2025,19.0,155628.59,General
+P1018,Pooja Mehta,27,Male,Cardiology,Dr. Iyer,11-06-2026,19-06-2026,8.0,87912.74,Emergency
+P1019,Priya Nair,4,Female,Pediatrics,Dr. Bose,07-04-2025,11-04-2025,4.0,,Emergency
+P1020,Isha Mehta,30,Male,General Medicine,Dr. Patel,04-03-2025,17-03-2025,13.0,68856.92,Emergency
+P1021,Rohan Joshi,3,Male,Pediatrics,Dr. Sharma,13-10-2025,28-10-2025,,55494.19,General
+P1022,Vikram Nair,48,Male,Cardiology,Dr. Mehta,20-06-2025,04-07-2025,14.0,170814.01,Emergency
+P1023,Kavya Das,51,Female,Cardiology,Dr. Mehta,11-04-2026,21-04-2026,10.0,118345.94,Emergency
+P1024,Rahul Shah,25,Male,Orthopedics,Dr. Nair,17-08-2026,04-09-2026,18.0,104640.33,General
+P1025,Rohan Das,83,Male,Oncology,Dr. Joshi,24-03-2025,30-03-2025,6.0,70077.9,General
+P1026,Sanjay Verma,23,Female,Oncology,Dr. Joshi,25-03-2025,08-04-2025,14.0,221222.57,General
+P1027,Sneha Joshi,48,Female,General Medicine,Dr. Patel,29-09-2025,12-10-2025,13.0,51190.73,Emergency
+P1028,Manish Gupta,10,Male,Pediatrics,Dr. Bose,13-04-2025,16-04-2025,3.0,12825.81,General
+P1029,Riya Das,38,Male,Neurology,Dr. Kapoor,25-03-2026,12-04-2026,18.0,228050.45,General
+P1030,Riya Mehta,31,Female,Neurology,Dr. Rao,21-07-2026,26-07-2026,5.0,,General
+P1031,Diya Shah,24,Female,Oncology,Dr. Verma,05-04-2025,19-04-2025,14.0,238076.11,General
+P1032,Rohan Roy,88,Male,Neurology,Dr. Rao,14-03-2026,01-04-2026,18.0,207164.49,Emergency
+P1033,Diya Reddy,73,Male,Oncology,Dr. Verma,11-05-2025,13-05-2025,2.0,,General
+P1034,Meera Nair,70,Male,Orthopedics,Dr. Singh,08-06-2025,16-06-2025,8.0,89711.65,Emergency
+P1035,Isha Nair,14,Male,Pediatrics,Dr. Bose,12-09-2025,21-09-2025,9.0,41165.23,Emergency
+P1036,Ananya Mehta,76,Male,Neurology,Dr. Rao,25-12-2025,04-01-2026,10.0,173068.35,Emergency
+P1037,Karan Das,26,Female,Orthopedics,Dr. Singh,13-10-2025,25-10-2025,12.0,94142.23,General
+P1038,Priya Roy,51,Female,Orthopedics,Dr. Nair,09-02-2025,13-02-2025,4.0,30752.0,General
+P1039,Aarav Verma,42,Male,Oncology,Dr. Joshi,18-09-2025,20-09-2025,2.0,32322.99,General
+P1040,Sneha Verma,60,Female,Cardiology,Dr. Iyer,18-11-2025,22-11-2025,4.0,54282.25,Emergency
+P1041,Karan Das,9,Male,Pediatrics,Dr. Bose,11-05-2025,18-05-2025,7.0,36772.12,Emergency
+P1042,Sanjay Iyer,56,Female,Oncology,Dr. Joshi,21-10-2025,28-10-2025,7.0,129303.88,Emergency
+P1043,Sneha Verma,9,Female,Pediatrics,Dr. Sharma,30-04-2026,06-05-2026,6.0,35238.07,Emergency
+P1044,Pooja Iyer,43,Male,General Medicine,Dr. Khan,31-05-2025,01-06-2025,1.0,2880.87,General
+P1045,Aarav Desai,67,Female,General Medicine,Dr. Patel,22-05-2026,04-06-2026,,41950.65,General
+P1046,Isha Joshi,24,Male,General Medicine,Dr. Khan,25-07-2026,02-08-2026,8.0,35244.58,General
+P1047,Kavya Joshi,74,Male,Oncology,Dr. Joshi,01-06-2026,15-06-2026,14.0,238195.78,General
+P1048,Arjun Joshi,53,Male,Orthopedics,Dr. Nair,18-06-2026,04-07-2026,16.0,162107.29,Emergency
+P1049,Karan Roy,87,Male,Orthopedics,Dr. Singh,24-03-2025,29-03-2025,5.0,30639.54,General
+P1050,Neha Nair,9,Male,Pediatrics,Dr. Bose,23-04-2026,07-05-2026,14.0,46543.44,General
+P1051,Kavya Iyer,56,Male,Cardiology,Dr. Iyer,04-02-2026,18-02-2026,14.0,175120.26,Emergency
+P1052,Karan Roy,21,Male,Orthopedics,Dr. Nair,03-02-2026,14-02-2026,11.0,87351.63,General
+P1053,Neha Patel,68,Female,Oncology,Dr. Verma,01-08-2026,02-08-2026,1.0,11787.63,General
+P1054,Karan Gupta,45,Female,Orthopedics,Dr. Nair,11-04-2026,22-04-2026,11.0,74593.77,General
+P1055,Rohan Das,9,Male,Pediatrics,Dr. Sharma,23-02-2025,07-03-2025,12.0,43781.33,General
+P1056,Isha Iyer,37,Male,Neurology,Dr. Kapoor,02-09-2025,07-09-2025,5.0,74129.81,Emergency
+P1057,Aarav Gupta,32,Female,Orthopedics,Dr. Nair,17-06-2025,27-06-2025,,59783.46,General
+P1058,Riya Desai,49,Male,Cardiology,Dr. Iyer,15-04-2025,25-04-2025,10.0,110263.2,General
+P1059,Neha Joshi,2,Male,Pediatrics,Dr. Bose,03-06-2026,14-06-2026,11.0,,Emergency
+P1060,Manish Das,76,Female,General Medicine,Dr. Khan,06-06-2025,20-06-2025,14.0,,Emergency
+P1061,Rohan Gupta,10,Female,Pediatrics,Dr. Sharma,02-10-2025,13-10-2025,11.0,70119.0,Emergency
+P1062,Rahul Patel,66,Female,Oncology,Dr. Verma,11-12-2025,12-12-2025,1.0,14660.15,General
+P1063,Vikram Desai,53,Male,Orthopedics,Dr. Nair,24-07-2026,25-07-2026,1.0,7408.2,General
+P1064,Rohan Gupta,78,Male,Oncology,Dr. Joshi,18-05-2026,02-06-2026,15.0,326635.34,Emergency
+P1065,Neha Roy,65,Female,Orthopedics,Dr. Nair,30-04-2026,18-05-2026,18.0,174522.51,Emergency
+P1066,Kavya Roy,47,Male,Orthopedics,Dr. Singh,04-05-2025,11-05-2025,7.0,46930.92,General
+P1067,Sneha Mehta,85,Female,General Medicine,Dr. Patel,17-10-2025,21-10-2025,4.0,17028.4,General
+P1068,Kavya Gupta,34,Male,Cardiology,Dr. Iyer,08-10-2025,10-10-2025,2.0,30119.25,Emergency
+P1069,Diya Gupta,78,Female,Cardiology,Dr. Mehta,06-05-2026,21-05-2026,15.0,130997.65,General
+P1070,Sanjay Gupta,10,Male,Pediatrics,Dr. Sharma,24-02-2025,01-03-2025,5.0,17491.98,General
+P1071,Aditya Gupta,46,Female,Oncology,Dr. Joshi,20-06-2026,03-07-2026,13.0,242575.86,Emergency
+P1072,Rohan Patel,30,Male,Oncology,Dr. Verma,01-08-2025,08-08-2025,7.0,91367.66,General
+P1073,Diya Mehta,70,Female,Cardiology,Dr. Iyer,07-04-2026,27-04-2026,20.0,186292.12,General
+P1074,Ananya Das,51,Male,Cardiology,Dr. Iyer,22-07-2025,05-08-2025,14.0,140440.18,Emergency
+P1075,Aditya Roy,57,Female,Cardiology,Dr. Iyer,06-08-2026,16-08-2026,10.0,91761.91,General
+P1076,Neha Roy,74,Female,Oncology,Dr. Joshi,24-03-2025,13-04-2025,20.0,229580.51,General
+P1077,Meera Joshi,20,Female,Cardiology,Dr. Iyer,03-10-2025,22-10-2025,19.0,140239.81,General
+P1078,Rahul Reddy,80,Male,Oncology,Dr. Verma,04-04-2025,20-04-2025,16.0,218171.64,General
+P1079,Rohan Reddy,5,Female,Pediatrics,Dr. Bose,15-02-2026,05-03-2026,18.0,76597.43,Emergency
+P1080,Diya Mehta,14,Female,Pediatrics,Dr. Bose,02-01-2025,20-01-2025,18.0,96500.49,Emergency
+P1081,Pooja Desai,88,Male,Cardiology,Dr. Mehta,15-05-2025,25-05-2025,10.0,91715.22,General
+P1082,Isha Joshi,88,Male,Orthopedics,Dr. Singh,22-02-2026,25-02-2026,3.0,,General
+P1083,Ananya Joshi,52,Male,General Medicine,Dr. Khan,02-03-2026,18-03-2026,16.0,72246.85,General
+P1084,Neha Reddy,35,Female,Oncology,Dr. Verma,13-03-2025,22-03-2025,9.0,149478.53,General
+P1085,Priya Reddy,80,Female,General Medicine,Dr. Khan,02-06-2025,17-06-2025,15.0,56137.74,General
+P1086,Neha Shah,48,Female,Neurology,Dr. Kapoor,09-08-2026,22-08-2026,13.0,170429.63,Emergency
+P1087,Kabir Verma,13,Female,Pediatrics,Dr. Sharma,05-06-2025,21-06-2025,16.0,106696.7,Emergency
+P1088,Kabir Desai,76,Female,Cardiology,Dr. Iyer,16-01-2025,21-01-2025,5.0,45224.52,General
+P1089,Rahul Das,28,Female,Oncology,Dr. Verma,03-12-2025,21-12-2025,18.0,324325.54,Emergency
+P1090,Isha Das,54,Male,Cardiology,Dr. Iyer,21-08-2025,24-08-2025,3.0,27458.61,General
+P1091,Sneha Reddy,21,Female,General Medicine,Dr. Khan,17-02-2025,28-02-2025,11.0,46125.76,General
+P1092,Karan Iyer,41,Male,Neurology,Dr. Kapoor,24-06-2025,30-06-2025,6.0,55405.96,General
+P1093,Manish Das,76,Female,General Medicine,Dr. Khan,06-06-2025,20-06-2025,14.0,,Emergency
+P1094,Ananya Das,51,Male,Cardiology,Dr. Iyer,22-07-2025,05-08-2025,14.0,140440.18,Emergency
+P1095,Aarav Desai,67,Female,General Medicine,Dr. Patel,22-05-2026,04-06-2026,,41950.65,General
+P1005,Diya Das,64,Male,Cardiology,Dr. Iyer,15-08-2026,22-08-2026,7.0,72594.01,General
+P1018,Pooja Mehta,27,Male,Cardiology,Dr. Iyer,11-06-2026,19-06-2026,8.0,87912.74,Emergency
+P1032,Rohan Roy,88,Male,Neurology,Dr. Rao,14-03-2026,01-04-2026,18.0,207164.49,Emergency
+P1057,Aarav Gupta,32,Female,Orthopedics,Dr. Nair,17-06-2025,27-06-2025,,59783.46,General
+P1079,Rohan Reddy,5,Female,Pediatrics,Dr. Bose,15-02-2026,05-03-2026,18.0,76597.43,Emergency
